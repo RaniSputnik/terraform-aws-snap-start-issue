@@ -1,0 +1,7 @@
+.mypy_cache/
+.terraform
+*.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfstate.lockinfo
+*.zip
