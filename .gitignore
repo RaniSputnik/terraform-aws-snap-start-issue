@@ -3,5 +3,5 @@
 *.lock.hcl
 *.tfstate
 *.tfstate.backup
-*.tfstate.lockinfo
+*.tfstate.lock.info
 *.zip
